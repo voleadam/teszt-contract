@@ -221,3 +221,92 @@ section.intro .intro-primary { padding: 0; }
 
 #folyamat .step-icon .ph { font-size: 36px; }
 .footer-grid { padding-bottom: 120px; }
+
+/* Process layout: image and an overlapping row of joined white cards. */
+#folyamat .section-head { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 56px; }
+#folyamat .process-photo { height: 520px; background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85') center 53% / cover; }
+#folyamat .steps { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: -140px 56px 0; border: 0; }
+#folyamat .steps .process-step { display: flex; flex-direction: column; justify-content: space-between; min-height: 270px; padding: 32px; text-align: left; background: #fff; border-right: 1px solid #e1e1dc; }
+#folyamat .steps .process-step:last-child { border-right: 0; }
+#folyamat .process-label { color: var(--red); font-family: Caveat, cursive; font-size: 22px; font-weight: 500; line-height: 1.2; }
+#folyamat .steps .process-step h3 { margin: 0 0 14px; font-size: 24px; }
+#folyamat .steps .process-step p { max-width: none; margin: 0; font-size: 14px; }
+@media (min-width: 810px) and (max-width: 1199px) {
+  #folyamat .process-photo { height: 440px; }
+  #folyamat .steps { margin-left: 32px; margin-right: 32px; }
+  #folyamat .steps .process-step { padding: 24px; min-height: 260px; }
+  #folyamat .steps .process-step h3 { font-size: 20px; }
+}
+@media (max-width: 809px) {
+  #folyamat .section-head { margin-bottom: 36px; }
+  #folyamat .process-photo { height: 320px; }
+  #folyamat .steps { grid-template-columns: 1fr; margin: -70px 20px 0; }
+  #folyamat .steps .process-step { min-height: 180px; padding: 26px; border-right: 0; border-bottom: 1px solid #e1e1dc; gap: 36px; }
+  #folyamat .steps .process-step:last-child { border-bottom: 0; }
+  #folyamat .steps .process-step h3 { font-size: 20px; }
+}
+
+/* Business section inspired by the reference's image and dark benefit grid. */
+.commercial-heading { max-width: 860px; margin-bottom: 56px; }
+.commercial-heading p { max-width: 660px; margin: 28px 0 0; font-size: 18px; line-height: 1.6; }
+.commercial-layout { display: grid; grid-template-columns: 1fr 1fr; min-height: 610px; }
+.commercial-photo { min-height: 100%; background: linear-gradient(0deg, #14141426, #14141426), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=85') center / cover; }
+.commercial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-content: center; padding: 48px; }
+.commercial-grid article { min-width: 0; }
+.commercial-icon { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 28px; background: var(--red); color: #fff; font-size: 26px; }
+.commercial-grid h3 { font-size: 24px; line-height: 1.1; letter-spacing: -.03em; margin-bottom: 16px; }
+.commercial-grid p { margin: 0; font-size: 14px; line-height: 1.6; }
+.commercial-cta { margin-top: 40px; }
+@media (min-width: 810px) and (max-width: 1199px) {
+  .commercial-layout { min-height: 520px; }
+  .commercial-grid { padding: 32px; gap: 32px; }
+  .commercial-grid h3 { font-size: 22px; }
+}
+@media (max-width: 809px) {
+  .commercial-heading { margin-bottom: 36px; }
+  .commercial-heading p { font-size: 16px; }
+  .commercial-layout { grid-template-columns: 1fr; }
+  .commercial-photo { min-height: 320px; }
+  .commercial-grid { grid-template-columns: 1fr; padding: 36px 0 0; gap: 36px; }
+  .commercial-grid h3 { font-size: 20px; }
+}
+
+/* Match the reference: equal image and card grid, with distinct dark cards. */
+#uzleti .commercial-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+#uzleti .commercial-photo { min-width: 0; min-height: 100%; }
+#uzleti .commercial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(320px, 1fr)); gap: 24px; padding: 0; align-content: stretch; }
+#uzleti .commercial-grid article { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 28px; background: #1c1c1c; border: 1px solid #2f2f2f; }
+#uzleti .commercial-icon { flex: 0 0 auto; width: 56px; height: 56px; margin: 0 0 auto; background: #d63a2b; }
+#uzleti .commercial-grid h3 { width: 100%; margin: 32px 0 12px; padding-bottom: 12px; border-bottom: 1px solid #2f2f2f; color: #fff; font-size: 24px; line-height: 1.1; }
+#uzleti .commercial-grid p { color: #a6a6a0; }
+@media (min-width: 810px) and (max-width: 1199px) {
+  #uzleti .commercial-grid { grid-template-rows: repeat(2, minmax(280px, 1fr)); gap: 16px; }
+  #uzleti .commercial-layout { gap: 16px; }
+  #uzleti .commercial-grid article { padding: 22px; }
+  #uzleti .commercial-grid h3 { font-size: 20px; }
+}
+@media (max-width: 809px) {
+  #uzleti .commercial-layout { grid-template-columns: 1fr; gap: 20px; }
+  #uzleti .commercial-photo { min-height: 320px; }
+  #uzleti .commercial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; gap: 12px; }
+  #uzleti .commercial-grid article { min-height: 240px; padding: 20px; }
+  #uzleti .commercial-grid h3 { font-size: 18px; overflow-wrap: anywhere; }
+}
+@media (max-width: 420px) {
+  #uzleti .commercial-grid { grid-template-columns: 1fr; }
+  #uzleti .commercial-grid article { min-height: 220px; }
+}
+
+#uzleti .commercial-grid h3 { border-bottom: 0; padding-bottom: 0; }
+#uzleti .commercial-heading { max-width: none; margin-bottom: 56px; padding-bottom: 12px; border-bottom: 1px solid #2f2f2f; }
+#uzleti .commercial-heading h2 { max-width: 860px; }
+
+/* Shared icon opacity. */
+.ph { opacity: .9; }
+
+/* Navigation side spacing and primary action. */
+@media (min-width: 810px) {
+  .nav { width: auto; margin-left: 40px; margin-right: 40px; padding-left: 0; padding-right: 0; }
+}
+.nav-cta .btn.dark { background: #d63a2b; color: #fff; }
+.nav-cta .btn.dark:hover { background: #141414; color: #fff; }
